@@ -1,0 +1,39 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Kaushan+Script&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 96px;
+}
+
+body {
+  @apply bg-brand-cream font-body text-brand-ink antialiased;
+  background-image:
+    radial-gradient(600px circle at 10% 10%, rgba(194, 24, 91, 0.14), transparent 60%),
+    radial-gradient(700px circle at 90% 20%, rgba(75, 30, 90, 0.16), transparent 60%),
+    radial-gradient(600px circle at 50% 90%, rgba(224, 176, 75, 0.12), transparent 60%);
+  background-attachment: fixed;
+}
+
+@layer components {
+  .glass {
+    @apply border border-white/50 bg-white/60 shadow-xl shadow-brand-plum/5 backdrop-blur-xl;
+  }
+  .glass-soft {
+    @apply border border-white/40 bg-white/40 shadow-lg shadow-brand-plum/5 backdrop-blur-lg;
+  }
+  .glass-dark {
+    @apply border border-white/15 bg-brand-plum/80 text-white shadow-2xl shadow-brand-plum/30 backdrop-blur-xl;
+  }
+  .glass-input {
+    @apply rounded-xl border border-white/60 bg-white/70 px-4 py-3 text-sm text-brand-ink placeholder:text-brand-ink/45 outline-none backdrop-blur-md transition focus:border-brand-pink focus:bg-white focus:ring-2 focus:ring-brand-pink/20;
+  }
+  .glass-btn-primary {
+    @apply rounded-full bg-brand-plum/90 px-5 py-2.5 text-sm font-semibold text-white backdrop-blur-md transition hover:bg-brand-pink;
+  }
+  .glass-btn-outline {
+    @apply rounded-full border border-brand-plum/20 bg-white/50 px-4 py-2 text-sm font-semibold text-brand-plum backdrop-blur-md transition hover:bg-white;
+  }
+}
